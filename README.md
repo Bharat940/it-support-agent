@@ -2,6 +2,8 @@
 
 An autonomous AI agent that takes natural-language IT requests and executes them on a mock admin panel using browser automation. It simulates the actions of a human employee by interacting with the UI directly.
 
+**🌐 Live Demo:** [https://it-support-agent.onrender.com/](https://it-support-agent.onrender.com/)
+
 ## 🏗️ Architecture
 
 The system uses a **Unified Hosting** model where a single FastAPI backend serves both the React frontend and the IT management logic:
