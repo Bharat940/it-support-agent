@@ -1,0 +1,11 @@
+node_modules
+venv
+.env
+.git
+.gitignore
+__pycache__
+*.pyc
+frontend/dist
+frontend/node_modules
+database.db
+*.log

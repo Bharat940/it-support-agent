@@ -1,0 +1,28 @@
+<!-- Login page to login into the admin panel -->
+
+{% extends "base.html" %}
+{% block content %}
+<div class="max-w-md mx-auto mt-10 bg-gray-900 border border-gray-800 p-8 rounded-2xl shadow-xl">
+    <h2 class="text-2xl font-bold mb-6 text-center text-white">Login</h2>
+    {% if error %}
+    <div class="bg-red-900/30 border border-red-800 text-red-400 p-3 rounded-lg mb-6 text-sm">{{ error }}</div>
+    {% endif %}
+    <form method="post" action="/admin/login">
+        <div class="mb-5">
+            <label for="email" class="block text-gray-400 font-medium mb-2 text-sm">Email Address</label>
+            <input type="email" id="email" name="email"
+                class="w-full bg-gray-950 p-3 rounded-xl text-white focus:outline-none focus:ring-1 focus:ring-indigo-500 transition-shadow"
+                required>
+        </div>
+        <div class="mb-6">
+            <label for="password" class="block text-gray-400 font-medium mb-2 text-sm">Password</label>
+            <input type="password" id="password" name="password"
+                class="w-full bg-gray-950 p-3 rounded-xl text-white focus:outline-none focus:ring-1 focus:ring-indigo-500 transition-shadow"
+                required>
+        </div>
+        <button type="submit"
+            class="w-full bg-indigo-600 hover:bg-indigo-500 text-white font-semibold py-2.5 px-4 rounded-lg transition-colors">Sign
+            In</button>
+    </form>
+</div>
+{% endblock %}

@@ -1,0 +1,26 @@
+<!-- Assign license page to assign license to user -->
+
+{% extends "base.html" %}
+{% block content %}
+<div class="max-w-md mx-auto mt-10 bg-gray-900 border border-gray-800 p-8 rounded-2xl shadow-xl">
+    <h2 class="text-2xl font-bold mb-2 text-white">Assign License</h2>
+    <p class="mb-6 text-gray-500 text-sm">Assigning license to: <strong class="text-gray-300 font-medium">{{ user.email
+            }}</strong></p>
+    <form method="post" action="/admin/users/{{ user.id }}/assign-license">
+        <div class="mb-6">
+            <label for="license" class="block text-gray-400 font-medium mb-2 text-sm">License</label>
+            <select id="license" name="license"
+                class="w-full bg-gray-950 p-3 rounded-xl text-white focus:outline-none focus:ring-1 focus:ring-indigo-500 transition-shadow"
+                required>
+                <option value="Office365">Office365</option>
+                <option value="Slack">Slack</option>
+                <option value="Zoom">Zoom</option>
+                <option value="GitHub">GitHub</option>
+            </select>
+        </div>
+        <button type="submit"
+            class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-semibold py-2.5 px-4 rounded-lg transition-colors">Assign
+            License</button>
+    </form>
+</div>
+{% endblock %}
